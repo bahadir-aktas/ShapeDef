@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Oyunun Unity gerektirmeyen kuralları ve testleri. Dosyalar kopyalanmaz, Unity projesinden bağlanır.
+       Çalıştırma (repo kökünde): dotnet test cekirdek -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../unity/Assets/Kod/Dalga/DalgaCekirdek.cs" />
+    <Compile Include="../unity/Assets/Kod/Dalga/DalgaBitisGostergesi.cs" />
+    <Compile Include="../unity/Assets/Kod/Dusman/KurtBeyni.cs" />
+    <Compile Include="../unity/Assets/Kod/Dusman/AdimSayaci.cs" />
+    <Compile Include="../unity/Assets/Kod/Savas/Skor.cs" />
+    <Compile Include="../unity/Assets/Testler/EditMode/DalgaCekirdekTestleri.cs" />
+    <Compile Include="../unity/Assets/Testler/EditMode/DalgaBitisGostergesiTestleri.cs" />
+    <Compile Include="../unity/Assets/Testler/EditMode/KurtBeyniTestleri.cs" />
+    <Compile Include="../unity/Assets/Testler/EditMode/AdimSayaciTestleri.cs" />
+    <Compile Include="../unity/Assets/Testler/EditMode/SkorTestleri.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.4.0" />
+  </ItemGroup>
+
+</Project>
